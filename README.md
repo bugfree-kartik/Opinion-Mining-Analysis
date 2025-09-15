@@ -34,8 +34,7 @@ Includes a minimal dashboard and chart helpers.
 - dashboard.py # (Optional) Streamlit dashboard
 ---
 
-📊 Example dataset format
-text,sentiment
-"I love this product!",positive
-"Worst experience ever.",negative
-"It's okay, nothing special.",neutral
+📊 Example dataset format-
+- "I love this product!",positive
+- "Worst experience ever.",negative
+- "It's okay, nothing special.",neutral
